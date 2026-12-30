@@ -1,10 +1,12 @@
-Привет, я Артём. Делаю ассистентов и поиск по документам на LLM: Python, PostgreSQL с pgvector, вызов инструментов, локальные модели через Ollama и vLLM. До этого писал веб-сервисы и интеграции на Django и PHP.
+Hi, I'm Artyom. I build LLM assistants and document search: Python, PostgreSQL with pgvector, tool calling, local models on Ollama and vLLM. Before that I wrote web services and integrations in Django and PHP.
 
-**Проекты**
+**Projects**
 
-- [fastapi-docs-assistant](https://github.com/akimov2804/fastapi-docs-assistant): отвечает на вопросы по документации FastAPI со ссылками на разделы. RAG без фреймворков, с оценкой качества поиска.
-- [hh-vacancy-bot](https://github.com/akimov2804/hh-vacancy-bot): собирает вакансии с hh.ru, оценивает их с помощью Claude и присылает лучшие в Telegram.
-- [passengers](https://github.com/akimov2804/passengers): головоломка про московское метро для Android и браузера. Three.js и немного Kotlin.
-- [IntegrationID](https://github.com/akimov2804/IntegrationID): старый проект, конструктор интерфейсов на C# и WinForms.
+- [fastapi-docs-assistant](https://github.com/akimov2804/fastapi-docs-assistant): answers questions about FastAPI and links to the sections it used. RAG without frameworks, with search quality measured.
+- [hh-vacancy-bot](https://github.com/akimov2804/hh-vacancy-bot): collects vacancies from hh.ru, scores them with Claude and sends the best ones to Telegram.
+- [passengers](https://github.com/akimov2804/passengers): a puzzle game about the Moscow metro for Android and the browser. Three.js and a little Kotlin.
+- [IntegrationID](https://github.com/akimov2804/IntegrationID): an older project, a drag-and-drop interface designer in C# and WinForms.
 
 Telegram: [@akimov_art](https://t.me/akimov_art)
+
+[На русском](README.ru.md)
