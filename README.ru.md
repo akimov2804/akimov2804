@@ -8,7 +8,7 @@
 - Python, PostgreSQL и pgvector, вызов инструментов, Django, FastAPI, Airflow, Docker. Локальные модели на Ollama и vLLM в закрытом контуре.
 - Публикации об агрегации данных, моделировании и цифровых двойниках производственных систем.
 
-**Проекты**
+**Проекты с LLM**
 
 - [shopfloor-analyst](https://github.com/akimov2804/shopfloor-analyst): LLM-агент ищет, что пошло не так в смоделированном цехе. Внутри эксперимент: почасовые данные лучше пятиминутных, 86% верных диагнозов против 61% у диагноста на правилах, а таблица в 11 раз меньше.
 - [fastapi-docs-assistant](https://github.com/akimov2804/fastapi-docs-assistant): отвечает на вопросы по документации FastAPI со ссылками на разделы. RAG без фреймворков, с оценкой качества поиска.
@@ -17,6 +17,13 @@
 - [ru-pii-gateway](https://github.com/akimov2804/ru-pii-gateway): прячет персональные данные в русском тексте перед отправкой в модель и возвращает их в ответе.
 - [postgres-readonly-mcp](https://github.com/akimov2804/postgres-readonly-mcp): MCP-сервер, через который модель читает PostgreSQL, но ничего не может изменить.
 - [hh-vacancy-bot](https://github.com/akimov2804/hh-vacancy-bot): собирает вакансии с hh.ru, оценивает их с помощью Claude и присылает лучшие в Telegram.
+
+**Другие проекты**
+
+- [webhook-relay](https://github.com/akimov2804/webhook-relay): доставляет вебхуки и не теряет их. 10 000 событий дошли все, хотя воркеров убивали каждую секунду.
+- [job-shop-planner](https://github.com/akimov2804/job-shop-planner): планирует заказы в механическом цехе. В примере при работе по срокам опаздывают 12 заказов из 14, с решателем 2.
+- [pypi-pulse](https://github.com/akimov2804/pypi-pulse): Airflow и ClickHouse. Библиотеки для LLM выходят вчетверо чаще веба.
+- [vyshka](https://github.com/akimov2804/vyshka): симулятор авиадиспетчера для Android на Kotlin и OpenGL ES, без игрового движка. В тестах автопилот отрабатывает сотни смен.
 - [passengers](https://github.com/akimov2804/passengers): головоломка про московское метро для Android и браузера. Three.js и немного Kotlin.
 
 **Наука**

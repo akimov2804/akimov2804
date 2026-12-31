@@ -6,7 +6,7 @@ LLM engineer with a background in manufacturing research. I build assistants, ag
 - Python, PostgreSQL and pgvector, tool calling, Django, FastAPI, Airflow, Docker. Local models on Ollama and vLLM in closed networks.
 - Published on data aggregation, simulation and digital twins of production systems.
 
-**Projects**
+**LLM projects**
 
 - [shopfloor-analyst](https://github.com/akimov2804/shopfloor-analyst): an LLM agent that finds what went wrong in a simulated assembly shop. The experiment behind it: hourly data beats five-minute data, 86% against 61% correct diagnoses with a rule-based baseline, on a table 11 times smaller.
 - [fastapi-docs-assistant](https://github.com/akimov2804/fastapi-docs-assistant): answers questions about FastAPI and links to the sections it used. RAG without frameworks, tuned on a test set of real-style questions.
@@ -15,6 +15,13 @@ LLM engineer with a background in manufacturing research. I build assistants, ag
 - [ru-pii-gateway](https://github.com/akimov2804/ru-pii-gateway): hides personal data in Russian text before it reaches a model and puts it back in the answer.
 - [postgres-readonly-mcp](https://github.com/akimov2804/postgres-readonly-mcp): an MCP server that lets a model query PostgreSQL without being able to change anything.
 - [hh-vacancy-bot](https://github.com/akimov2804/hh-vacancy-bot): collects vacancies from hh.ru, scores them with Claude and sends the best ones to Telegram.
+
+**Other projects**
+
+- [webhook-relay](https://github.com/akimov2804/webhook-relay): delivers webhooks and does not lose them. 10,000 events all arrived while workers were being killed every second.
+- [job-shop-planner](https://github.com/akimov2804/job-shop-planner): plans orders in a machine shop. In the example, going by due dates leaves 12 orders of 14 late, the solver leaves 2.
+- [pypi-pulse](https://github.com/akimov2804/pypi-pulse): Airflow and ClickHouse. LLM libraries are released four times as often as web ones.
+- [vyshka](https://github.com/akimov2804/vyshka): an airport controller simulator for Android in Kotlin and OpenGL ES, without a game engine. An autopilot plays hundreds of shifts as a test.
 - [passengers](https://github.com/akimov2804/passengers): a puzzle game about the Moscow metro for Android and the browser. Three.js and a little Kotlin.
 
 **Research**
