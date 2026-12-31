@@ -19,12 +19,12 @@ LLM engineer with a background in manufacturing research. I build assistants, ag
 
 **Research**
 
-Postgraduate research at STANKIN (Moscow): data aggregation and simulation of production logistics systems. The thesis is not yet defended. Papers I would start with:
+Postgraduate research at STANKIN (Moscow): data aggregation and simulation of production logistics systems. The thesis is not yet defended. Papers I would start with, all co-authored:
 
-- *Data aggregation method for performance analysis of production and logistics systems of machine-building enterprises*, with S. Grigoriev. Avtomatizatsiya v promyshlennosti, 2025 (in Russian).
-- *Life cycle model of the production and logistics system of a machine-building enterprise*, with S. Ivashin. ASEDU-IV 2024, published 2025.
-- [*Modern approaches to building digital twins of products, processes, and systems*](https://doi.org/10.1134/S1052618823080046), with V. Dolgov et al. Journal of Machinery Manufacture and Reliability, 2023.
-- *Control and remote monitoring of a CNC lathe using a software-based controller*, with P. Nikishechkin. RusAutoCon 2022.
+- *Data aggregation method for performance analysis of production and logistics systems of machine-building enterprises*. Avtomatizatsiya v promyshlennosti, 2025 (in Russian).
+- *Life cycle model of the production and logistics system of a machine-building enterprise*. ASEDU-IV 2024, published 2025.
+- [*Modern approaches to building digital twins of products, processes, and systems*](https://doi.org/10.1134/S1052618823080046). Journal of Machinery Manufacture and Reliability, 2023.
+- *Control and remote monitoring of a CNC lathe using a software-based controller*. RusAutoCon 2022.
 
 [ORCID](https://orcid.org/0009-0006-8534-3935) · [All publications on eLibrary](https://elibrary.ru/author_items.asp?authorid=1205581)
 

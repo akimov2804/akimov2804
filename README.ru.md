@@ -21,12 +21,12 @@
 
 **Наука**
 
-В аспирантуре СТАНКИНа занимался агрегацией данных и моделированием производственно-логистических систем, диссертация пока не защищена. С чего начать:
+В аспирантуре СТАНКИНа занимался агрегацией данных и моделированием производственно-логистических систем, диссертация пока не защищена. С чего начать, все работы в соавторстве:
 
-- Метод агрегации данных для проведения анализа производительности производственно-логистической системы машиностроительных предприятий, с С.Н. Григорьевым. Автоматизация в промышленности, 2025.
-- Life cycle model of the production and logistics system of a machine-building enterprise, с С.С. Ивашиным. ASEDU-IV 2024, вышла в 2025.
-- [Modern approaches to building digital twins of products, processes, and systems](https://doi.org/10.1134/S1052618823080046), с В.А. Долговым и др. Journal of Machinery Manufacture and Reliability, 2023.
-- Control and remote monitoring of a CNC lathe using a software-based controller, с П.А. Никишечкиным. RusAutoCon 2022.
+- Метод агрегации данных для проведения анализа производительности производственно-логистической системы машиностроительных предприятий. Автоматизация в промышленности, 2025.
+- Life cycle model of the production and logistics system of a machine-building enterprise. ASEDU-IV 2024, вышла в 2025.
+- [Modern approaches to building digital twins of products, processes, and systems](https://doi.org/10.1134/S1052618823080046). Journal of Machinery Manufacture and Reliability, 2023.
+- Control and remote monitoring of a CNC lathe using a software-based controller. RusAutoCon 2022.
 
 [ORCID](https://orcid.org/0009-0006-8534-3935) · [Все публикации на eLibrary](https://elibrary.ru/author_items.asp?authorid=1205581)
 
