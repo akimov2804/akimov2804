@@ -1,15 +1,33 @@
+# Артём Акимов
+
 [English](README.md)
 
-Привет, я Артём. Делаю ассистентов и поиск по документам на LLM: Python, PostgreSQL с pgvector, вызов инструментов, локальные модели через Ollama и vLLM. До этого писал веб-сервисы и интеграции на Django и PHP.
+Разработчик систем ИИ с научной базой в производстве. Делаю ассистентов, агентов и поиск по документам и измеряю, насколько хорошо они работают.
 
-В аспирантуре СТАНКИНа занимался агрегацией данных в производственной логистике, диссертация пока не защищена.
+- Около 7 лет в разработке, с 2025 года занимаюсь LLM. На работе сделал двух RAG-ассистентов для туристической компании, для клиентов и для агентов, от архитектуры до продакшена.
+- Python, PostgreSQL и pgvector, вызов инструментов, Django, FastAPI, Airflow, Docker. Локальные модели на Ollama и vLLM в закрытом контуре.
+- Публикации об агрегации данных, моделировании и цифровых двойниках производственных систем.
 
 **Проекты**
 
-- [shopfloor-analyst](https://github.com/akimov2804/shopfloor-analyst): LLM-агент ищет, что пошло не так в смоделированном цехе. Внутри эксперимент о том, насколько подробные данные ему давать.
+- [shopfloor-analyst](https://github.com/akimov2804/shopfloor-analyst): LLM-агент ищет, что пошло не так в смоделированном цехе. Внутри эксперимент: почасовые данные лучше пятиминутных, 86% верных диагнозов против 61% у диагноста на правилах, а таблица в 11 раз меньше.
 - [fastapi-docs-assistant](https://github.com/akimov2804/fastapi-docs-assistant): отвечает на вопросы по документации FastAPI со ссылками на разделы. RAG без фреймворков, с оценкой качества поиска.
+- [prompt-regress](https://github.com/akimov2804/prompt-regress): отличает настоящее ухудшение промпта от шума. При тех же 200 запросах 200 примеров ловят плохой промпт куда чаще, чем 20 примеров по 10 повторов: 70% против 20% в моделировании.
+- [llm-priority-proxy](https://github.com/akimov2804/llm-priority-proxy): очередь к общей локальной модели, чтобы пакетные задачи не задерживали людей в чате.
+- [ru-pii-gateway](https://github.com/akimov2804/ru-pii-gateway): прячет персональные данные в русском тексте перед отправкой в модель и возвращает их в ответе.
+- [postgres-readonly-mcp](https://github.com/akimov2804/postgres-readonly-mcp): MCP-сервер, через который модель читает PostgreSQL, но ничего не может изменить.
 - [hh-vacancy-bot](https://github.com/akimov2804/hh-vacancy-bot): собирает вакансии с hh.ru, оценивает их с помощью Claude и присылает лучшие в Telegram.
 - [passengers](https://github.com/akimov2804/passengers): головоломка про московское метро для Android и браузера. Three.js и немного Kotlin.
-- [IntegrationID](https://github.com/akimov2804/IntegrationID): старый проект, конструктор интерфейсов на C# и WinForms.
+
+**Наука**
+
+В аспирантуре СТАНКИНа занимался агрегацией данных и моделированием производственно-логистических систем, диссертация пока не защищена. С чего начать:
+
+- Метод агрегации данных для проведения анализа производительности производственно-логистической системы машиностроительных предприятий, с С.Н. Григорьевым. Автоматизация в промышленности, 2025.
+- Life cycle model of the production and logistics system of a machine-building enterprise, с С.С. Ивашиным. ASEDU-IV 2024, вышла в 2025.
+- [Modern approaches to building digital twins of products, processes, and systems](https://doi.org/10.1134/S1052618823080046), с В.А. Долговым и др. Journal of Machinery Manufacture and Reliability, 2023.
+- Control and remote monitoring of a CNC lathe using a software-based controller, с П.А. Никишечкиным. RusAutoCon 2022.
+
+[ORCID](https://orcid.org/0009-0006-8534-3935) · [Все публикации на eLibrary](https://elibrary.ru/author_items.asp?authorid=1205581)
 
 Telegram: [@akimov_art](https://t.me/akimov_art)
