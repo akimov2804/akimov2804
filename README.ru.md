@@ -23,8 +23,8 @@
 - [webhook-relay](https://github.com/akimov2804/webhook-relay): доставляет вебхуки и не теряет их. 10 000 событий дошли все, хотя воркеров убивали каждую секунду.
 - [job-shop-planner](https://github.com/akimov2804/job-shop-planner): планирует заказы в механическом цехе. В примере при работе по срокам опаздывают 12 заказов из 14, с решателем 2.
 - [pypi-pulse](https://github.com/akimov2804/pypi-pulse): Airflow и ClickHouse. Библиотеки для LLM выходят вчетверо чаще веба.
-- [vyshka](https://github.com/akimov2804/vyshka): симулятор авиадиспетчера для Android на Kotlin и OpenGL ES, без игрового движка. В тестах автопилот отрабатывает сотни смен.
-- [passengers](https://github.com/akimov2804/passengers): головоломка про московское метро для Android и браузера. Three.js и немного Kotlin.
+- [vyshka](https://github.com/akimov2804/vyshka): симулятор авиадиспетчера для Android на Kotlin и OpenGL ES, без игрового движка. Движок собирается и в JavaScript: [играть в браузере](https://akimov2804.github.io/vyshka/).
+- [passengers](https://github.com/akimov2804/passengers): головоломка про московское метро для Android и браузера. Three.js и немного Kotlin. [Играть](https://akimov2804.github.io/passengers/).
 
 **Наука**
 

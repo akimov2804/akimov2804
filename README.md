@@ -21,8 +21,8 @@ LLM engineer with a background in manufacturing research. I build assistants, ag
 - [webhook-relay](https://github.com/akimov2804/webhook-relay): delivers webhooks and does not lose them. 10,000 events all arrived while workers were being killed every second.
 - [job-shop-planner](https://github.com/akimov2804/job-shop-planner): plans orders in a machine shop. In the example, going by due dates leaves 12 orders of 14 late, the solver leaves 2.
 - [pypi-pulse](https://github.com/akimov2804/pypi-pulse): Airflow and ClickHouse. LLM libraries are released four times as often as web ones.
-- [vyshka](https://github.com/akimov2804/vyshka): an airport controller simulator for Android in Kotlin and OpenGL ES, without a game engine. An autopilot plays hundreds of shifts as a test.
-- [passengers](https://github.com/akimov2804/passengers): a puzzle game about the Moscow metro for Android and the browser. Three.js and a little Kotlin.
+- [vyshka](https://github.com/akimov2804/vyshka): an airport controller simulator for Android in Kotlin and OpenGL ES, without a game engine. The engine is also compiled to JavaScript: [play in the browser](https://akimov2804.github.io/vyshka/).
+- [passengers](https://github.com/akimov2804/passengers): a puzzle game about the Moscow metro for Android and the browser. Three.js and a little Kotlin. [Play](https://akimov2804.github.io/passengers/).
 
 **Research**
 
